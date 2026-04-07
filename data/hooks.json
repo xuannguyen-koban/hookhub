@@ -1,0 +1,114 @@
+[
+  {
+    "id": "block-dangerous-commands",
+    "name": "Block Dangerous Commands",
+    "category": "PreToolUse",
+    "description": "Prevents execution of destructive shell commands like rm -rf, DROP TABLE, and other dangerous patterns.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192"
+  },
+  {
+    "id": "auto-lint-on-save",
+    "name": "Auto Lint on Save",
+    "category": "PostToolUse",
+    "description": "Automatically runs the project linter after any file write operation to catch issues early.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192"
+  },
+  {
+    "id": "session-context-loader",
+    "name": "Session Context Loader",
+    "category": "SessionStart",
+    "description": "Loads project context, recent git history, and open issues at the start of each session.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "auto-commit-on-stop",
+    "name": "Auto Commit on Stop",
+    "category": "Stop",
+    "description": "Creates a WIP commit with staged changes whenever Claude finishes responding.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "slack-notification",
+    "name": "Slack Notification",
+    "category": "Notification",
+    "description": "Sends a Slack message to a configured channel when Claude needs user attention.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "prompt-guard",
+    "name": "Prompt Guard",
+    "category": "UserPromptSubmit",
+    "description": "Validates user prompts against configurable rules to prevent accidental destructive requests.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192"
+  },
+  {
+    "id": "file-guard",
+    "name": "File Guard",
+    "category": "PreToolUse",
+    "description": "Blocks modifications to protected files and directories like .env, CI configs, and lock files.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg"
+  },
+  {
+    "id": "test-runner-post-edit",
+    "name": "Test Runner Post Edit",
+    "category": "PostToolUse",
+    "description": "Runs relevant test suites after code edits to catch regressions immediately.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg"
+  },
+  {
+    "id": "env-validator",
+    "name": "Environment Validator",
+    "category": "SessionStart",
+    "description": "Checks that required environment variables and tools are available before starting work.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg"
+  },
+  {
+    "id": "branch-protector",
+    "name": "Branch Protector",
+    "category": "PreToolUse",
+    "description": "Prevents direct commits and force-pushes to main/master branches.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192"
+  },
+  {
+    "id": "summary-generator",
+    "name": "Summary Generator",
+    "category": "Stop",
+    "description": "Generates a markdown summary of all changes made during the session when Claude stops.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "config-watcher",
+    "name": "Config File Watcher",
+    "category": "FileChanged",
+    "description": "Monitors configuration files for changes and validates them against expected schemas.",
+    "repoUrl": "https://github.com/carlrannaberg/claudekit",
+    "author": "carlrannaberg"
+  },
+  {
+    "id": "desktop-notifier",
+    "name": "Desktop Notifier",
+    "category": "Notification",
+    "description": "Shows native OS desktop notifications when Claude completes long-running tasks.",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler"
+  },
+  {
+    "id": "prompt-template-expander",
+    "name": "Prompt Template Expander",
+    "category": "UserPromptSubmit",
+    "description": "Expands shorthand aliases in user prompts into full instruction templates.",
+    "repoUrl": "https://github.com/karanb192/claude-code-hooks",
+    "author": "karanb192"
+  }
+]
